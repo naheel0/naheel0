@@ -14,7 +14,7 @@
 
 ## 👋 About Me
 - 💼 Full-Stack .NET Developer based in Kerala, India
-- 🚀 Built and deployed 2 full-stack platforms with secure authentication, payments, AI integrations and CI/CD — live at [naheel.me](https://www.naheel.me/)
+- 🚀 Built and deployed 2 full-stack platforms with secure authentication, payments, AI integrations and CI/CD — live at [naheel.me](https://naheel.me/)
 - ⚙️ React on the front, ASP.NET Core / .NET 8 (Clean Architecture, EF Core, SignalR) on the back
 - 💬 Ask me about full-stack .NET and real-time applications
 
@@ -70,7 +70,7 @@
 MES KVM College, Valanchery · University of Calicut
 
 ## 🔗 Connect with Me
-<p align="center"><a href="https://www.linkedin.com/in/naheel-muhammad-6b7077378/" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/LinkedIN.svg" alt="LinkedIN" width="40" height="40" style="margin: 0 8px;"/></a> <a href="mailto:hello@naheel.me" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/Gmail.svg" alt="Email" width="40" height="40" style="margin: 0 8px;"/></a> <a href="https://www.naheel.me/" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/WWW.svg" alt="Website" width="40" height="40" style="margin: 0 8px;"/></a></p>
+<p align="center"><a href="https://www.linkedin.com/in/naheel-muhammad-6b7077378/" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/LinkedIN.svg" alt="LinkedIN" width="40" height="40" style="margin: 0 8px;"/></a> <a href="mailto:hello@naheel.me" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/Gmail.svg" alt="Email" width="40" height="40" style="margin: 0 8px;"/></a> <a href="https://naheel.me/" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/WWW.svg" alt="Website" width="40" height="40" style="margin: 0 8px;"/></a></p>
 
 <div align="center">
   <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" alt="Bottom Line" width="100%" />
